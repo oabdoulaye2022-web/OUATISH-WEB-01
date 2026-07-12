@@ -1,0 +1,61 @@
+{
+  "collections": {
+    "registrations": {
+      "description": "Student registrations and onboarding details",
+      "fields": {
+        "name": {
+          "type": "string",
+          "required": true
+        },
+        "email": {
+          "type": "string",
+          "required": true
+        },
+        "phone": {
+          "type": "string",
+          "required": true
+        },
+        "currentLevel": {
+          "type": "string",
+          "required": true
+        },
+        "estimatedLevel": {
+          "type": "string",
+          "required": true
+        },
+        "objective": {
+          "type": "string",
+          "required": false
+        },
+        "selectedProgramId": {
+          "type": "string",
+          "required": true
+        },
+        "selectedFormula": {
+          "type": "string",
+          "required": true
+        },
+        "paymentStatus": {
+          "type": "string",
+          "required": true
+        },
+        "paymentMethod": {
+          "type": "string",
+          "required": false
+        },
+        "createdAt": {
+          "type": "timestamp",
+          "required": true
+        },
+        "onboardingCallDate": {
+          "type": "string",
+          "required": false
+        },
+        "onboardingCallTime": {
+          "type": "string",
+          "required": false
+        }
+      }
+    }
+  }
+}

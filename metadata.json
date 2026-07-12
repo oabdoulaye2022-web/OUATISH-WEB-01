@@ -1,0 +1,6 @@
+{
+  "name": "Ouattish Training",
+  "description": "Plateforme moderne de formation et de coaching linguistique en anglais et préparation aux certifications (TOEFL, TOEIC, IELTS) en Afrique subsaharienne. Apprendre autrement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
